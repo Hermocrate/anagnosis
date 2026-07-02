@@ -1,0 +1,7 @@
+com\anagnosis\model\Book.class
+com\anagnosis\storage\BookRepository.class
+module-info.class
+com\anagnosis\MainApp.class
+com\anagnosis\ui\AnagnosisView$1.class
+com\anagnosis\ui\AnagnosisView.class
+com\anagnosis\model\BookStatus.class
